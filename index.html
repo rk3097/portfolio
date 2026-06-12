@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rahul Kalashetti · Technical Program Manager</title>
+<meta name="description" content="TPM with 6+ years driving cross-functional AI and tech programs.">
+<meta name="theme-color" content="#0a0a0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🤖%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rahul Kalashetti · Technical Program Manager">
+<meta property="og:description" content="TPM with 6+ years across AI, SaaS, and enterprise tech. Currently at TELUS Digital, Bangalore.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Rahul Kalashetti · Technical Program Manager">
+<meta name="twitter:description" content="TPM with 6+ years across AI, SaaS, and enterprise tech. Currently at TELUS Digital, Bangalore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@1,400;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scroll-progress"></div>
+<canvas id="bg-canvas"></canvas>
+<div id="cursor"></div>
+<div id="cursor-follower"></div>
+
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">rk<span class="dot">.</span></a>
+  <ul class="nav-links">
+    <li><a href="#about" class="nav-link">about</a></li>
+    <li><a href="#experience" class="nav-link">experience</a></li>
+    <li><a href="#projects" class="nav-link">projects</a></li>
+    <li><a href="#contact" class="nav-link">contact</a></li>
+  </ul>
+  <a href="mailto:srkalashetti73@gmail.com" class="nav-cta magnetic">hire me</a>
+  <button id="snake-trigger" title="Play a game 🎮" aria-label="Easter egg game">🎮</button>
+  <button class="hamburger" aria-label="menu"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="mm-link">about</a>
+  <a href="#experience" class="mm-link">experience</a>
+  <a href="#projects" class="mm-link">projects</a>
+  <a href="#contact" class="mm-link">contact</a>
+</div>
+
+<section id="hero">
+  <div class="aurora aurora-1"></div>
+  <div class="aurora aurora-2"></div>
+  <div class="hero-left reveal-left">
+    <div class="hero-eyebrow"><span class="status-dot"></span><span class="eyebrow-text">open to opportunities</span></div>
+    <h1 class="hero-title">Rahul Kalashetti</h1>
+    <p class="hero-role"><span id="typewriter"></span><span class="cursor-blink">|</span></p>
+    <p class="hero-desc fade-up delay-2">6+ years getting messy, multi-team programs out the door, across AI, SaaS, and enterprise tech.</p>
+    <div class="hero-actions fade-up delay-3">
+      <a href="#experience" class="btn-primary magnetic">view experience <span class="btn-arrow">→</span></a>
+      <a href="#contact" class="btn-ghost magnetic">get in touch</a>
+    </div>
+    <div class="hero-meta fade-up delay-4">
+      <span class="meta-chip">📍 Bangalore, India</span>
+      <span class="meta-chip">💼 TELUS Digital</span>
+      <span class="meta-chip" id="ist-clock">🕐 …</span>
+    </div>
+  </div>
+  <div class="hero-right reveal-right">
+    <div class="hero-card glass-card">
+      <div class="card-glow"></div>
+      <div class="hc-top">
+        <div class="hc-avatar">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-label="robot mascot">
+            <defs>
+              <linearGradient id="bot-grad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#a78bfa"/>
+                <stop offset="1" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+            <line x1="24" y1="14" x2="24" y2="8" stroke="url(#bot-grad)" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="24" cy="6.5" r="2" fill="#06b6d4">
+              <animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/>
+            </circle>
+            <rect x="9" y="14" width="30" height="25" rx="9" fill="#161627" stroke="url(#bot-grad)" stroke-width="1.6"/>
+            <circle cx="14.5" cy="30" r="1.4" fill="rgba(139,92,246,.35)"/>
+            <circle cx="33.5" cy="30" r="1.4" fill="rgba(139,92,246,.35)"/>
+            <g id="robot-eyes">
+              <ellipse cx="18.5" cy="25.5" rx="2.6" ry="2.6" fill="#67e8f9">
+                <animate attributeName="ry" values="2.6;2.6;.3;2.6" keyTimes="0;.92;.96;1" dur="4.4s" repeatCount="indefinite"/>
+              </ellipse>
+              <ellipse cx="29.5" cy="25.5" rx="2.6" ry="2.6" fill="#67e8f9">
+                <animate attributeName="ry" values="2.6;2.6;.3;2.6" keyTimes="0;.92;.96;1" dur="4.4s" repeatCount="indefinite"/>
+              </ellipse>
+            </g>
+            <g id="robot-eyes-happy">
+              <path d="M15.8 26.3 Q18.5 23.3 21.2 26.3" stroke="#67e8f9" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+              <path d="M26.8 26.3 Q29.5 23.3 32.2 26.3" stroke="#67e8f9" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+            </g>
+            <path id="robot-mouth" d="M20 32.5 Q24 35.5 28 32.5" stroke="#a78bfa" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="hc-label">currently</div>
+          <div class="hc-role">TPM @ TELUS Digital</div>
+        </div>
+      </div>
+      <div class="hc-divider"></div>
+      <div class="hc-stats">
+        <div class="hc-stat"><span class="hc-num counter" data-target="6">0</span><span class="hc-plus">+</span><span class="hc-unit">years exp</span></div>
+        <div class="hc-stat"><span class="hc-num counter" data-target="35">0</span><span class="hc-plus">%</span><span class="hc-unit">release accuracy ↑</span></div>
+        <div class="hc-stat"><span class="hc-num counter" data-target="40">0</span><span class="hc-plus">%</span><span class="hc-unit">defects reduced</span></div>
+      </div>
+      <div class="hc-divider"></div>
+      <div class="hc-tags">
+        <span class="hc-tag">OKR Management</span>
+        <span class="hc-tag">AI Initiatives</span>
+        <span class="hc-tag">Agile/Scrum</span>
+        <span class="hc-tag">Go-to-Market</span>
+        <span class="hc-tag">Stakeholders</span>
+        <span class="hc-tag">Python</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Marquee Ticker ── -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">Technical Program Manager</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">AI Initiatives</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item italic">OKR Management</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Stakeholder Alignment</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Agile / Scrum</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item italic">Product Strategy</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Cross-functional Delivery</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Python Automation</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item italic">Go-to-Market</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Release Management</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Operational Excellence</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item italic">Enterprise Scale</span><span class="marquee-sep">✦</span>
+    <!-- duplicate for seamless loop -->
+    <span class="marquee-item">Technical Program Manager</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">AI Initiatives</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item italic">OKR Management</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Stakeholder Alignment</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Agile / Scrum</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item italic">Product Strategy</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Cross-functional Delivery</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Python Automation</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item italic">Go-to-Market</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Release Management</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item">Operational Excellence</span><span class="marquee-sep">✦</span>
+    <span class="marquee-item italic">Enterprise Scale</span><span class="marquee-sep">✦</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label reveal-fade">// about</div>
+    <h2 class="section-title reveal-fade">The person behind the <em>programs</em></h2>
+    <div class="about-grid">
+      <div class="about-text reveal-left">
+        <p>I'm a Technical Program Manager with 6+ years across AI, SaaS, and enterprise tech. My job is simple to describe and hard to do: get engineering, product, and business to agree on a plan, then make sure it actually ships.</p>
+        <p>Right now I'm at <strong>TELUS Digital</strong>, running multi-quarter AI initiatives: OKR planning, launch reviews, and the unglamorous coordination work that keeps releases on track.</p>
+        <p>Outside of programs, I like automating busywork. If a status update can be a Python script instead of a meeting, I'll write the script.</p>
+        <div class="skills-grid">
+          <div class="skill-item"><span class="skill-bar" data-width="95"></span><span class="skill-name">Program Management</span></div>
+          <div class="skill-item"><span class="skill-bar" data-width="90"></span><span class="skill-name">Agile / Scrum</span></div>
+          <div class="skill-item"><span class="skill-bar" data-width="85"></span><span class="skill-name">Stakeholder Management</span></div>
+          <div class="skill-item"><span class="skill-bar" data-width="80"></span><span class="skill-name">Python / Automation</span></div>
+        </div>
+      </div>
+      <div class="about-aside reveal-right">
+        <div class="aside-block glass-card"><div class="aside-label">education</div><div class="aside-val">B.E. Computer Science<br><span class="aside-sub">Gogte Institute of Technology, 2015–2019</span></div></div>
+        <div class="aside-block glass-card"><div class="aside-label">certifications</div><div class="aside-val">Google Project Management (PMP)<br><span class="aside-sub">Agile Project Management</span></div></div>
+        <div class="aside-block glass-card"><div class="aside-label">location</div><div class="aside-val">Bangalore, India 🇮🇳</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="section-inner">
+    <div class="section-label reveal-fade">// experience · release history</div>
+    <h2 class="section-title reveal-fade">Career <em>changelog</em></h2>
+    <div class="timeline">
+      <div class="tl-item scroll-reveal">
+        <div class="tl-meta"><span class="tl-version latest">v4.0</span><div class="tl-date">Jun 2025 – Present</div><div class="tl-company">TELUS Digital</div><div class="tl-dot"></div></div>
+        <div class="tl-body glass-card">
+          <div class="tl-role">Technical Program Manager <span class="tl-status live">● in production</span></div>
+          <div class="tl-location">📍 Bangalore, India · Full-time</div>
+          <p class="tl-desc">TELUS Digital (formerly TELUS International) is the digital experience and AI services arm of TELUS, building AI data solutions and customer experience platforms for global brands. I run delivery for multi-quarter AI initiatives, working day-to-day with engineering, product, and business teams.</p>
+          <ul class="tl-list">
+            <li>Run OKR planning, tracking, and quarterly reviews for 4+ AI product squads</li>
+            <li>Work with PMs and engineering leads on roadmaps, turning vague asks into plans teams can actually commit to</li>
+            <li>Set up launch review gates (readiness checklists, go/no-go calls) that cut production incidents at launch</li>
+            <li>Built Python scripts and dashboards that flag sprint risks, dependencies, and release blockers before they bite</li>
+            <li>Keep engineering, legal, compliance, and leadership in sync for high-visibility AI launches</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item scroll-reveal">
+        <div class="tl-meta"><span class="tl-version">v3.0</span><div class="tl-date">Nov 2022 – Apr 2025</div><div class="tl-company">UrbanPiper</div><div class="tl-dot"></div></div>
+        <div class="tl-body glass-card">
+          <div class="tl-role">Technical Program Manager / Senior QA Engineer <span class="tl-status">● shipped</span></div>
+          <div class="tl-location">📍 Bangalore, India · Full-time</div>
+          <p class="tl-desc">UrbanPiper powers restaurant tech: integrations with Swiggy, Zomato, Dunzo, and 20+ POS systems for brands like McDonald's, KFC, and Pizza Hut. I split my time between running programs and owning quality for the critical integrations.</p>
+          <ul class="tl-list">
+            <li>Led <strong>Project Prism</strong>, an overhaul of our release process: release accuracy up <strong>35%</strong>, production defects down <strong>40%</strong></li>
+            <li>Reworked sprint cadence and dependency mapping across 3 squads: throughput up <strong>20%</strong>, rollover stories down <strong>15%</strong></li>
+            <li>Owned QA for the Swiggy, Zomato, and POS integrations: API contract tests, edge cases, regression suites</li>
+            <li>Ran blameless post-mortems and turned what we learned into playbooks other teams picked up</li>
+            <li>Managed go-live readiness for 10+ restaurant brand onboardings: timelines, risks, sign-offs</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item scroll-reveal">
+        <div class="tl-meta"><span class="tl-version">v2.0</span><div class="tl-date">Feb 2022 – Sep 2022</div><div class="tl-company">Future Focus (Pfizer)</div><div class="tl-dot"></div></div>
+        <div class="tl-body glass-card">
+          <div class="tl-role">Software Test Engineer <span class="tl-status">● shipped</span></div>
+          <div class="tl-location">📍 Bangalore, India · Contract</div>
+          <p class="tl-desc">Worked with Pfizer's data engineering team (through Future Focus Infotech) on pharmaceutical data pipelines, the kind of environment where bad data isn't an option.</p>
+          <ul class="tl-list">
+            <li>Built API and database test suites for clinical data pipelines, covering compliance and data integrity checks</li>
+            <li>Untangled dependencies between the ingestion, transformation, and reporting layers, which cut integration failures at release</li>
+            <li>Worked with release managers on readiness assessments for 3 major platform releases, all delivered on time</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item scroll-reveal">
+        <div class="tl-meta"><span class="tl-version">v1.0</span><div class="tl-date">Sep 2019 – Jan 2021</div><div class="tl-company">IonIdea</div><div class="tl-dot"></div></div>
+        <div class="tl-body glass-card">
+          <div class="tl-role">Associate Software Test Engineer <span class="tl-status">● shipped</span></div>
+          <div class="tl-location">📍 Bangalore, India · Full-time</div>
+          <p class="tl-desc">My first job in tech. IonIdea is an IT services company with teams in Bangalore and the US, where I tested web and mobile products and learned how software actually gets built, and broken.</p>
+          <ul class="tl-list">
+            <li>Ran functional, regression, and UAT testing across web and mobile apps, with the test plans and defect reports to show for it</li>
+            <li>Worked with developers and BAs to pin down requirements before they turned into defects</li>
+            <li>Spotted recurring slow points in our QA workflow and proposed changes the team adopted, shortening test cycles</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-inner">
+    <div class="section-label reveal-fade">// projects</div>
+    <h2 class="section-title reveal-fade">Things I've <em>built</em></h2>
+    <div class="projects-grid">
+      <div class="proj-card scroll-reveal featured">
+        <div class="proj-left">
+          <div class="proj-top"><span class="proj-icon">⚡</span><span class="proj-badge">Featured</span><span class="proj-status">● shipped</span></div>
+          <h3 class="proj-title">Linear Timesheet Automation</h3>
+          <p class="proj-desc">An n8n workflow that pulls completed Linear issues, has an LLM estimate time spent per task from complexity and labels, and sends out a formatted weekly timesheet. Built it so engineers never have to log hours and I still get accurate effort numbers.</p>
+          <div class="proj-impact"><span>2h/week saved per engineer</span><span>LLM time inference</span><span>Zero manual entry</span><span>TSV + email export</span></div>
+        </div>
+        <div class="proj-right">
+          <div class="proj-stack"><span>n8n</span><span>Linear API</span><span>OpenAI GPT-4</span><span>Python</span><span>Workflow Automation</span></div>
+        </div>
+      </div>
+
+      <div class="proj-card scroll-reveal">
+        <div class="proj-top"><span class="proj-icon">🛡️</span><span class="proj-status">● shipped</span></div>
+        <h3 class="proj-title">Snyk Security Dashboard</h3>
+        <p class="proj-desc">A dashboard on top of the Snyk API: vulnerability counts by severity, SLA breach tracking, per-project drill-downs, and trend charts. One place to check AppSec status instead of clicking through Snyk project by project.</p>
+        <div class="proj-impact"><span>SLA breach alerts</span><span>Multi-project view</span><span>Trend analysis</span></div>
+        <div class="proj-stack"><span>React</span><span>FastAPI</span><span>Snyk API</span><span>Recharts</span><span>Python</span></div>
+      </div>
+
+      <div class="proj-card scroll-reveal">
+        <div class="proj-top"><span class="proj-icon">🔍</span><span class="proj-status">● shipped</span></div>
+        <h3 class="proj-title">Vendor Risk AI Assessor</h3>
+        <p class="proj-desc">Point it at a vendor's domain and it checks SSL certificates, DNS health, security headers, and open ports, then GPT-4 writes up a risk report with severity ratings and suggested fixes. Vendor due diligence without the week of back-and-forth.</p>
+        <div class="proj-impact"><span>Automated due diligence</span><span>GPT-4 risk scoring</span><span>PDF report export</span></div>
+        <div class="proj-stack"><span>Python</span><span>GPT-4</span><span>FastAPI</span><span>SSL/DNS scanning</span></div>
+      </div>
+
+      <div class="proj-card scroll-reveal">
+        <div class="proj-top"><span class="proj-icon">📊</span><span class="proj-status">● shipped</span></div>
+        <h3 class="proj-title">Linear Insights Agent</h3>
+        <p class="proj-desc">Ask your Linear workspace questions in plain English, like "what's blocking the team this sprint?" or "show me velocity for Q2", and it answers by fetching issues, cycles, and team data through tool calls.</p>
+        <div class="proj-impact"><span>Natural language queries</span><span>Sprint health insights</span><span>Velocity trends</span></div>
+        <div class="proj-stack"><span>OpenAI Tool Calling</span><span>Linear API</span><span>React</span><span>FastAPI</span></div>
+      </div>
+
+      <div class="proj-card scroll-reveal">
+        <div class="proj-top"><span class="proj-icon">🚴</span><span class="proj-status">● shipped</span></div>
+        <h3 class="proj-title">RideConnect</h3>
+        <p class="proj-desc">A social platform for motorcycle riders: trip planning with routes, group ride coordination, events, a feed, and real-time chat over WebSockets. I ride, none of the existing apps did what I wanted, so I built it, auth to deployment.</p>
+        <div class="proj-impact"><span>Full auth system</span><span>Real-time chat</span><span>Trip + event management</span></div>
+        <div class="proj-stack"><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>WebSockets</span><span>JWT</span></div>
+      </div>
+
+      <div class="proj-card scroll-reveal">
+        <div class="proj-top"><span class="proj-icon">🗺️</span><span class="proj-status">● shipped</span></div>
+        <h3 class="proj-title">Product Roadmap Dashboard</h3>
+        <p class="proj-desc">A roadmap tool for TPMs: initiatives organised by pod, status tracking, completion stats, and a quick modal editor. Built it to get my own roadmaps out of spreadsheets.</p>
+        <div class="proj-impact"><span>Pod-based organisation</span><span>Status tracking</span><span>Completion analytics</span></div>
+        <div class="proj-stack"><span>React</span><span>FastAPI</span><span>SQLite</span><span>Vite</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-label reveal-fade">// contact</div>
+    <h2 class="section-title reveal-fade">Let's <em>connect</em></h2>
+    <p class="contact-sub reveal-fade">Open to TPM / Senior PM roles. Let's talk about what you're building.</p>
+    <p class="contact-availability reveal-fade"><span class="status-dot"></span> currently available &nbsp;·&nbsp; avg response &lt; 24h &nbsp;·&nbsp; IST (GMT+5:30)</p>
+    <div class="contact-grid">
+      <div class="contact-links reveal-left">
+        <a href="mailto:srkalashetti73@gmail.com" class="contact-item glass-card"><span class="ci-icon">✉️</span><div><div class="ci-label">email</div><div class="ci-val">srkalashetti73@gmail.com</div></div><span class="ci-arrow">→</span></a>
+        <a href="tel:+919148498073" class="contact-item glass-card"><span class="ci-icon">📱</span><div><div class="ci-label">phone</div><div class="ci-val">+91 91484 98073</div></div><span class="ci-arrow">→</span></a>
+        <a href="https://linkedin.com/in/rahul-kalashetti" target="_blank" class="contact-item glass-card"><span class="ci-icon">💼</span><div><div class="ci-label">linkedin</div><div class="ci-val">rahul-kalashetti</div></div><span class="ci-arrow">→</span></a>
+        <a href="https://github.com/rahulkalashetti" target="_blank" class="contact-item glass-card"><span class="ci-icon">🐙</span><div><div class="ci-label">github</div><div class="ci-val">rahulkalashetti</div></div><span class="ci-arrow">→</span></a>
+      </div>
+      <form class="contact-form reveal-right" id="contactForm" action="https://formspree.io/f/xdavwyay" method="POST">
+        <div class="form-row">
+          <div class="form-group"><label>name</label><input type="text" name="name" placeholder="Your name" required></div>
+          <div class="form-group"><label>email</label><input type="email" name="email" placeholder="your@email.com" required></div>
+        </div>
+        <div class="form-group"><label>subject</label><input type="text" name="subject" placeholder="What's this about?"></div>
+        <div class="form-group"><label>message</label><textarea name="message" placeholder="Tell me about the role or project..." required></textarea></div>
+        <button type="submit" class="btn-primary magnetic">send message <span class="btn-arrow">→</span></button>
+        <div class="form-success" id="formSuccess">Message sent! I'll get back to you soon. 🚀</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">rk<span class="dot">.</span></span>
+    <span class="footer-copy">© <span id="footer-year">2026</span> Rahul Kalashetti · Bangalore, India <span class="footer-version">v2.0.0</span></span>
+    <div class="footer-links">
+      <a href="https://linkedin.com/in/rahul-kalashetti" target="_blank">LinkedIn</a>
+      <a href="https://github.com/rahulkalashetti" target="_blank">GitHub</a>
+      <a href="mailto:srkalashetti73@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTop" aria-label="scroll to top">↑</button>
+
+<script>
+// ── Canvas particle background ──
+const canvas = document.getElementById('bg-canvas');
+const ctx = canvas.getContext('2d');
+let W, H, particles = [];
+function resize(){ W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+resize(); window.addEventListener('resize', resize);
+class Particle {
+  constructor(){ this.reset(); }
+  reset(){ this.x=Math.random()*W; this.y=Math.random()*H; this.r=Math.random()*1.5+.3; this.vx=(Math.random()-.5)*.3; this.vy=(Math.random()-.5)*.3; this.a=Math.random()*.5+.1; }
+  update(){ this.x+=this.vx; this.y+=this.vy; if(this.x<0||this.x>W||this.y<0||this.y>H) this.reset(); }
+  draw(){ ctx.beginPath(); ctx.arc(this.x,this.y,this.r,0,Math.PI*2); ctx.fillStyle=`rgba(139,92,246,${this.a})`; ctx.fill(); }
+}
+for(let i=0;i<120;i++) particles.push(new Particle());
+function drawLines(){
+  for(let i=0;i<particles.length;i++) for(let j=i+1;j<particles.length;j++){
+    const dx=particles[i].x-particles[j].x, dy=particles[i].y-particles[j].y, d=Math.sqrt(dx*dx+dy*dy);
+    if(d<120){ ctx.beginPath(); ctx.moveTo(particles[i].x,particles[i].y); ctx.lineTo(particles[j].x,particles[j].y); ctx.strokeStyle=`rgba(139,92,246,${.15*(1-d/120)})`; ctx.lineWidth=.5; ctx.stroke(); }
+  }
+}
+// shooting stars
+let comets=[];
+function spawnComet(){
+  if(comets.length>=3) return; // rAF pauses in background tabs but setInterval keeps firing — don't stockpile a meteor shower
+  const fromLeft=Math.random()<.5;
+  comets.push({
+    x:fromLeft?-50:Math.random()*W*.6, y:Math.random()*H*.45,
+    vx:7+Math.random()*5, vy:2.5+Math.random()*2.5,
+    life:0, max:50+Math.random()*40
+  });
+}
+setInterval(()=>{ if(Math.random()<.55) spawnComet(); },3500);
+function drawComets(){
+  comets=comets.filter(c=>c.life<c.max&&c.x<W+100&&c.y<H+100);
+  comets.forEach(c=>{
+    c.x+=c.vx; c.y+=c.vy; c.life++;
+    const fade=1-(c.life/c.max);
+    const tx=c.x-c.vx*9, ty=c.y-c.vy*9;
+    const grad=ctx.createLinearGradient(c.x,c.y,tx,ty);
+    grad.addColorStop(0,`rgba(167,139,250,${.9*fade})`);
+    grad.addColorStop(.4,`rgba(6,182,212,${.35*fade})`);
+    grad.addColorStop(1,'rgba(6,182,212,0)');
+    ctx.beginPath(); ctx.moveTo(c.x,c.y); ctx.lineTo(tx,ty);
+    ctx.strokeStyle=grad; ctx.lineWidth=1.6; ctx.stroke();
+    ctx.beginPath(); ctx.arc(c.x,c.y,1.8,0,Math.PI*2);
+    ctx.fillStyle=`rgba(255,255,255,${.9*fade})`; ctx.fill();
+  });
+}
+function animCanvas(){ ctx.clearRect(0,0,W,H); particles.forEach(p=>{p.update();p.draw();}); drawLines(); drawComets(); requestAnimationFrame(animCanvas); }
+animCanvas();
+
+// ── Custom cursor ──
+const cur = document.getElementById('cursor'), fol = document.getElementById('cursor-follower');
+let mx=0,my=0,fx=0,fy=0;
+document.addEventListener('mousemove',e=>{ mx=e.clientX; my=e.clientY; cur.style.left=mx+'px'; cur.style.top=my+'px'; });
+(function animCursor(){ fx+=(mx-fx)*.12; fy+=(my-fy)*.12; fol.style.left=fx+'px'; fol.style.top=fy+'px'; requestAnimationFrame(animCursor); })();
+document.querySelectorAll('a,button,.proj-card,.contact-item').forEach(el=>{ el.addEventListener('mouseenter',()=>{ cur.classList.add('hover'); fol.classList.add('hover'); }); el.addEventListener('mouseleave',()=>{ cur.classList.remove('hover'); fol.classList.remove('hover'); }); });
+
+// ── Text Scramble on hero role ──
+class TextScramble {
+  constructor(el){ this.el=el; this.chars='!<>-_\/[]{}=+*^?#________'; this.update=this.update.bind(this); }
+  setText(newText){
+    const old=this.el.innerText, len=Math.max(old.length,newText.length);
+    return new Promise(res=>{
+      this.queue=[];
+      for(let i=0;i<len;i++){
+        const from=old[i]||'', to=newText[i]||'';
+        const start=Math.floor(Math.random()*20), end=start+Math.floor(Math.random()*20);
+        this.queue.push({from,to,start,end});
+      }
+      cancelAnimationFrame(this.frameReq);
+      this.frame=0; this.resolve=res; this.update();
+    });
+  }
+  update(){
+    let output='', complete=0;
+    for(let i=0,n=this.queue.length;i<n;i++){
+      let {from,to,start,end}=this.queue[i], char;
+      if(this.frame>=end){ complete++; char=to; }
+      else if(this.frame>=start){ char=this.chars[Math.floor(Math.random()*this.chars.length)]; }
+      else { char=from; }
+      output+=char;
+    }
+    this.el.innerText=output;
+    if(complete===this.queue.length){ this.resolve(); } else { this.frameReq=requestAnimationFrame(this.update); this.frame++; }
+  }
+}
+
+// ── Typewriter with scramble ──
+const roles=['Technical Program Manager','AI Program Lead','Agile Practitioner','Product Strategist'];
+const tw=document.getElementById('typewriter');
+if(tw){
+  const scrambler=new TextScramble(tw);
+  let ri=0;
+  const next=()=>{ scrambler.setText(roles[ri]).then(()=>{ setTimeout(()=>{ ri=(ri+1)%roles.length; next(); },2200); }); };
+  next();
+}
+
+// ── Word-by-word stagger on hero title ──
+document.querySelectorAll('.hero-title').forEach(el=>{
+  const text=el.textContent.trim();
+  const words=text.split(' ');
+  el.innerHTML=words.map((w,i)=>`<span class="word-reveal" style="animation-delay:${i*0.1}s">${w}</span>`).join(' ');
+});
+
+// ── Navbar scroll ──
+const nav=document.getElementById('navbar');
+window.addEventListener('scroll',()=>{ nav.classList.toggle('scrolled',window.scrollY>60); document.getElementById('scrollTop').classList.toggle('visible',window.scrollY>400); });
+
+// ── Hamburger ──
+const ham=document.querySelector('.hamburger'), mm=document.getElementById('mobileMenu');
+ham.addEventListener('click',()=>{ ham.classList.toggle('open'); mm.classList.toggle('open'); });
+mm.querySelectorAll('.mm-link').forEach(l=>l.addEventListener('click',()=>{ ham.classList.remove('open'); mm.classList.remove('open'); }));
+
+// ── Scroll reveal ──
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('revealed'); io.unobserve(e.target); } }),{threshold:.15});
+document.querySelectorAll('.scroll-reveal,.reveal-fade,.reveal-left,.reveal-right').forEach(el=>io.observe(el));
+
+// ── Counters ──
+const cio=new IntersectionObserver(entries=>entries.forEach(e=>{ if(e.isIntersecting){ const el=e.target,target=+el.dataset.target; let n=0; const step=target/60; const t=setInterval(()=>{ n=Math.min(n+step,target); el.textContent=Math.floor(n); if(n>=target) clearInterval(t); },20); cio.unobserve(el); } }),{threshold:.5});
+document.querySelectorAll('.counter').forEach(el=>cio.observe(el));
+
+// ── Skill bars with spring easing ──
+const sbio=new IntersectionObserver(entries=>entries.forEach(e=>{ if(e.isIntersecting){ const bar=e.target; bar.style.transition='width 1.2s cubic-bezier(0.34,1.56,0.64,1)'; bar.style.width=bar.dataset.width+'%'; sbio.unobserve(bar); } }),{threshold:.3});
+document.querySelectorAll('.skill-bar').forEach(el=>sbio.observe(el));
+
+// ── Magnetic buttons ──
+document.querySelectorAll('.magnetic').forEach(btn=>{
+  btn.addEventListener('mousemove',e=>{
+    const r=btn.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;
+    btn.style.transform=`translate(${x*.25}px,${y*.25}px) scale(1.05)`;
+    btn.style.transition='transform 0.1s ease';
+  });
+  btn.addEventListener('mouseleave',()=>{ btn.style.transform=''; btn.style.transition='transform 0.4s cubic-bezier(0.34,1.56,0.64,1)'; });
+});
+
+// ── 3D tilt on project cards ──
+document.querySelectorAll('.proj-card').forEach(card=>{
+  card.addEventListener('mousemove',e=>{
+    const r=card.getBoundingClientRect();
+    const x=(e.clientX-r.left)/r.width-0.5;
+    const y=(e.clientY-r.top)/r.height-0.5;
+    card.style.transform=`perspective(800px) rotateY(${x*12}deg) rotateX(${-y*12}deg) scale(1.03)`;
+    card.style.transition='transform 0.1s ease';
+    // spotlight (tinted per-card via --accent-rgb)
+    const ac=getComputedStyle(card).getPropertyValue('--accent-rgb').trim()||'139,92,246';
+    const px=((e.clientX-r.left)/r.width)*100;
+    const py=((e.clientY-r.top)/r.height)*100;
+    card.style.background=`radial-gradient(circle at ${px}% ${py}%, rgba(${ac},0.15) 0%, transparent 60%), var(--glass-bg, rgba(255,255,255,0.04))`;
+  });
+  card.addEventListener('mouseleave',()=>{
+    card.style.transform='';
+    card.style.transition='transform 0.5s cubic-bezier(0.34,1.56,0.64,1)';
+    card.style.background='';
+  });
+});
+
+// ── Clip-path reveal on section titles ──
+// Observe the section label as proxy: a fully clipped title never
+// reports intersection, so watching the title itself never fires.
+const titleObs=new IntersectionObserver(entries=>entries.forEach(e=>{
+  if(e.isIntersecting){
+    const t=e.target.parentElement.querySelector('.section-title');
+    if(t) t.classList.add('title-revealed','revealed');
+    titleObs.unobserve(e.target);
+  }
+}),{threshold:.5});
+document.querySelectorAll('.section-title').forEach(el=>el.classList.add('title-clip'));
+document.querySelectorAll('.section-label').forEach(el=>titleObs.observe(el));
+
+// ── Cursor spotlight on glass cards ──
+document.querySelectorAll('.glass-card').forEach(card=>{
+  card.addEventListener('mousemove',e=>{
+    const r=card.getBoundingClientRect();
+    const px=((e.clientX-r.left)/r.width)*100;
+    const py=((e.clientY-r.top)/r.height)*100;
+    card.style.setProperty('--mx',px+'%');
+    card.style.setProperty('--my',py+'%');
+    card.classList.add('spotlight');
+  });
+  card.addEventListener('mouseleave',()=>card.classList.remove('spotlight'));
+});
+
+// ── Scroll top ──
+document.getElementById('scrollTop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+// ── Contact form (Formspree) ──
+document.getElementById('contactForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const form=e.target;
+  const btn=form.querySelector('button[type="submit"]');
+  const note=document.getElementById('formSuccess');
+  const original=btn.innerHTML;
+  btn.disabled=true; btn.innerHTML='sending…';
+  try{
+    const res=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});
+    if(res.ok){
+      note.textContent="Message sent! I'll get back to you soon. 🚀";
+      note.classList.remove('error'); note.classList.add('show');
+      form.reset();
+    }else{
+      const data=await res.json().catch(()=>({}));
+      note.textContent=(data.errors&&data.errors.map(x=>x.message).join(', '))||'Something went wrong. Email me directly instead?';
+      note.classList.add('error','show');
+    }
+  }catch(err){
+    note.textContent='Network error. Email me directly instead?';
+    note.classList.add('error','show');
+  }
+  btn.disabled=false; btn.innerHTML=original;
+  setTimeout(()=>note.classList.remove('show'),6000);
+});
+
+// ── Active nav link ──
+const sections=document.querySelectorAll('section[id]');
+window.addEventListener('scroll',()=>{ let cur=''; sections.forEach(s=>{ if(window.scrollY>=s.offsetTop-200) cur=s.id; }); document.querySelectorAll('.nav-link').forEach(l=>{ l.classList.toggle('active',l.getAttribute('href')==='#'+cur); }); });
+
+// ── Easter Egg: Konami Code → Snake Game ──
+(function(){
+  const KONAMI=[38,38,40,40,37,39,37,39,66,65];
+  let kIdx=0;
+  document.addEventListener('keydown',e=>{
+    if(e.keyCode===KONAMI[kIdx]){ kIdx++; if(kIdx===KONAMI.length){ kIdx=0; openSnake(); } } else { kIdx=0; }
+  });
+
+  // Build modal once
+  const modal=document.createElement('div');
+  modal.id='snake-modal';
+  modal.innerHTML=`
+    <div class="snake-box">
+      <div class="snake-header">
+        <span class="snake-title">// snake.exe</span>
+        <div class="snake-meta"><span id="snake-score">score: 0</span><span id="snake-hi">best: 0</span></div>
+        <button id="snake-close">✕</button>
+      </div>
+      <canvas id="snake-canvas" width="300" height="300"></canvas>
+      <div class="snake-footer">
+        <span class="snake-hint">↑ ↓ ← → to move &nbsp;·&nbsp; <kbd>P</kbd> pause &nbsp;·&nbsp; <kbd>R</kbd> restart</span>
+      </div>
+      <div class="snake-dpad">
+        <button data-dir="up">▲</button>
+        <div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div>
+      </div>
+    </div>`;
+  document.body.appendChild(modal);
+
+  const canvas=document.getElementById('snake-canvas');
+  const ctx=canvas.getContext('2d');
+  const CELL=15, COLS=20, ROWS=20;
+  let snake,dir,nextDir,food,score,hiScore=0,loop,paused,dead;
+
+  function rnd(n){return Math.floor(Math.random()*n);}
+  function spawnFood(){
+    let f;
+    do{ f={x:rnd(COLS),y:rnd(ROWS)}; }
+    while(snake.some(s=>s.x===f.x&&s.y===f.y));
+    return f;
+  }
+  function initGame(){
+    snake=[{x:10,y:10},{x:9,y:10},{x:8,y:10}];
+    dir={x:1,y:0}; nextDir={x:1,y:0};
+    food=spawnFood(); score=0; paused=false; dead=false;
+    document.getElementById('snake-score').textContent='score: 0';
+    if(loop) clearInterval(loop);
+    loop=setInterval(tick,120);
+  }
+  function tick(){
+    if(paused||dead) return;
+    dir=nextDir;
+    const head={x:snake[0].x+dir.x, y:snake[0].y+dir.y};
+    // wall wrap
+    head.x=(head.x+COLS)%COLS; head.y=(head.y+ROWS)%ROWS;
+    // self collision
+    if(snake.some(s=>s.x===head.x&&s.y===head.y)){ dead=true; drawDead(); return; }
+    snake.unshift(head);
+    if(head.x===food.x&&head.y===food.y){
+      score++; if(score>hiScore) hiScore=score;
+      document.getElementById('snake-score').textContent='score: '+score;
+      document.getElementById('snake-hi').textContent='best: '+hiScore;
+      food=spawnFood();
+    } else { snake.pop(); }
+    draw();
+  }
+  function draw(){
+    ctx.fillStyle='#0a0a0f'; ctx.fillRect(0,0,canvas.width,canvas.height);
+    // grid dots
+    ctx.fillStyle='rgba(139,92,246,0.06)';
+    for(let x=0;x<COLS;x++) for(let y=0;y<ROWS;y++) ctx.fillRect(x*CELL+7,y*CELL+7,1,1);
+    // food
+    const fx=food.x*CELL, fy=food.y*CELL;
+    ctx.shadowColor='#06b6d4'; ctx.shadowBlur=10;
+    ctx.fillStyle='#06b6d4'; ctx.fillRect(fx+2,fy+2,CELL-4,CELL-4);
+    ctx.shadowBlur=0;
+    // snake
+    snake.forEach((s,i)=>{
+      const t=i/snake.length;
+      ctx.fillStyle=i===0?'#a78bfa':`rgba(139,92,246,${1-t*0.6})`;
+      if(i===0){ ctx.shadowColor='#8b5cf6'; ctx.shadowBlur=8; }
+      ctx.fillRect(s.x*CELL+1,s.y*CELL+1,CELL-2,CELL-2);
+      ctx.shadowBlur=0;
+    });
+  }
+  function drawDead(){
+    draw();
+    ctx.fillStyle='rgba(10,10,15,0.75)'; ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle='#a78bfa'; ctx.font='bold 18px JetBrains Mono,monospace';
+    ctx.textAlign='center'; ctx.fillText('game over',canvas.width/2,canvas.height/2-10);
+    ctx.fillStyle='#94a3b8'; ctx.font='12px JetBrains Mono,monospace';
+    ctx.fillText('press R to restart',canvas.width/2,canvas.height/2+14);
+  }
+
+  // keyboard
+  document.addEventListener('keydown',e=>{
+    if(!modal.classList.contains('open')) return;
+    const map={38:{x:0,y:-1},40:{x:0,y:1},37:{x:-1,y:0},39:{x:1,y:0}};
+    if(map[e.keyCode]){
+      e.preventDefault();
+      const nd=map[e.keyCode];
+      if(nd.x!==-dir.x||nd.y!==-dir.y) nextDir=nd;
+    }
+    if(e.key==='p'||e.key==='P') paused=!paused;
+    if(e.key==='r'||e.key==='R') initGame();
+  });
+
+  // d-pad touch
+  modal.querySelectorAll('[data-dir]').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const map={up:{x:0,y:-1},down:{x:0,y:1},left:{x:-1,y:0},right:{x:1,y:0}};
+      const nd=map[btn.dataset.dir];
+      if(nd.x!==-dir.x||nd.y!==-dir.y) nextDir=nd;
+    });
+  });
+
+  document.getElementById('snake-close').addEventListener('click',closeSnake);
+  modal.addEventListener('click',e=>{ if(e.target===modal) closeSnake(); });
+
+  function openSnake(){
+    modal.classList.add('open');
+    initGame(); draw();
+  }
+  function closeSnake(){
+    modal.classList.remove('open');
+    if(loop) clearInterval(loop);
+  }
+
+  // expose for footer button
+  window._openSnake = openSnake;
+
+  // wire footer button
+  const triggerBtn = document.getElementById('snake-trigger');
+  if(triggerBtn) triggerBtn.addEventListener('click', openSnake);
+
+  // hint in console
+  console.log('%c↑↑↓↓←→←→BA · try it 😏','color:#8b5cf6;font-size:14px;font-weight:bold;');
+})();
+
+// ── Scroll progress bar ──
+(function(){
+  const bar=document.getElementById('scroll-progress');
+  window.addEventListener('scroll',()=>{
+    const h=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.width=(h>0?(window.scrollY/h)*100:0)+'%';
+  },{passive:true});
+})();
+
+// ── Footer year ──
+document.getElementById('footer-year').textContent=new Date().getFullYear();
+
+// ── Time-aware greeting ──
+(function(){
+  const el=document.querySelector('.eyebrow-text');
+  if(!el) return;
+  const h=new Date().getHours();
+  const g=h<12?'good morning':h<17?'good afternoon':'good evening';
+  el.textContent=g+' · open to opportunities';
+})();
+
+// ── Robot mascot: eyes follow the cursor ──
+(function(){
+  const eyes=document.getElementById('robot-eyes');
+  const av=document.querySelector('.hc-avatar');
+  if(!eyes||!av) return;
+  document.addEventListener('mousemove',e=>{
+    const r=av.getBoundingClientRect();
+    const dx=e.clientX-(r.left+r.width/2);
+    const dy=e.clientY-(r.top+r.height/2);
+    const d=Math.hypot(dx,dy)||1;
+    const m=Math.min(d/80,1)*1.7;
+    eyes.setAttribute('transform','translate('+(dx/d*m)+' '+(dy/d*m)+')');
+  },{passive:true});
+  // happy reaction when hovering hiring CTAs
+  document.querySelectorAll('.nav-cta,.btn-primary,a[href^="mailto"]').forEach(el=>{
+    el.addEventListener('mouseenter',()=>av.classList.add('happy'));
+    el.addEventListener('mouseleave',()=>av.classList.remove('happy'));
+  });
+})();
+
+// ── Live Bangalore clock ──
+(function(){
+  const el=document.getElementById('ist-clock');
+  if(!el) return;
+  function tick(){
+    const t=new Date().toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'});
+    el.textContent='🕐 '+t+' · my local time';
+  }
+  tick(); setInterval(tick,30000);
+})();
+</script>
+
+<!-- Snake Game Modal Styles -->
+<style>
+#snake-modal{
+  display:none;position:fixed;inset:0;z-index:9999;
+  background:rgba(0,0,0,.7);backdrop-filter:blur(8px);
+  align-items:center;justify-content:center;
+}
+#snake-modal.open{display:flex;}
+.snake-box{
+  background:#0f0f1a;border:1px solid rgba(139,92,246,.35);
+  border-radius:16px;overflow:hidden;
+  box-shadow:0 0 60px rgba(139,92,246,.2),0 0 0 1px rgba(139,92,246,.1);
+  display:flex;flex-direction:column;align-items:center;
+  animation:snakeIn .3s cubic-bezier(.34,1.56,.64,1);
+}
+@keyframes snakeIn{from{opacity:0;transform:scale(.85);}to{opacity:1;transform:scale(1);}}
+.snake-header{
+  width:100%;display:flex;align-items:center;gap:.75rem;
+  padding:.6rem 1rem;border-bottom:1px solid rgba(139,92,246,.15);
+}
+.snake-title{font-family:'JetBrains Mono',monospace;font-size:.8rem;color:#8b5cf6;flex:1;}
+.snake-meta{display:flex;gap:1rem;}
+.snake-meta span{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:#94a3b8;}
+#snake-close{
+  background:none;border:none;color:#94a3b8;font-size:.9rem;
+  cursor:pointer;padding:.2rem .4rem;border-radius:4px;transition:color .2s;
+}
+#snake-close:hover{color:#a78bfa;}
+#snake-canvas{display:block;border-bottom:1px solid rgba(139,92,246,.1);}
+.snake-footer{padding:.4rem 1rem;width:100%;}
+.snake-hint{font-family:'JetBrains Mono',monospace;font-size:.65rem;color:rgba(148,163,184,.5);}
+.snake-hint kbd{
+  background:rgba(139,92,246,.15);border:1px solid rgba(139,92,246,.3);
+  border-radius:3px;padding:.05rem .3rem;color:#a78bfa;font-size:.65rem;
+}
+.snake-dpad{
+  display:flex;flex-direction:column;align-items:center;gap:.3rem;
+  padding:.5rem 1rem .75rem;
+}
+.snake-dpad button{
+  background:rgba(139,92,246,.12);border:1px solid rgba(139,92,246,.25);
+  color:#a78bfa;border-radius:6px;width:36px;height:36px;font-size:.9rem;
+  cursor:pointer;transition:all .15s;
+}
+.snake-dpad button:hover{background:rgba(139,92,246,.3);}
+.snake-dpad>div{display:flex;gap:.3rem;}
+
+/* Navbar game button */
+#snake-trigger{
+  background:none;
+  border:1px solid rgba(139,92,246,.3);
+  border-radius:8px;
+  padding:.3rem .55rem;
+  font-size:1.05rem;
+  cursor:pointer;
+  transition:all .2s ease;
+  color:inherit;
+  line-height:1;
+  display:flex;align-items:center;
+}
+#snake-trigger:hover{
+  border-color:rgba(139,92,246,.7);
+  background:rgba(139,92,246,.15);
+  transform:scale(1.18) rotate(-8deg);
+  box-shadow:0 0 14px rgba(139,92,246,.35);
+}
+</style>
+</body>
+</html>
