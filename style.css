@@ -727,3 +727,28 @@ body::after {
     radial-gradient(50% 45% at 35% 55%, rgba(139,92,246,.06), transparent 70%),
     var(--bg);
 }
+
+/* ── Reduced motion: respect OS-level animation preferences ── */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;
+    scroll-behavior:auto !important;
+  }
+  html{scroll-behavior:auto;}
+  #bg-canvas{display:none;}
+  .marquee-track{animation:none !important;transform:none !important;}
+  .aurora{display:none;}
+  /* reveal animations must not leave content invisible */
+  .scroll-reveal,.reveal-fade,.reveal-left,.reveal-right,
+  .fade-up,.word-reveal{opacity:1 !important;transform:none !important;}
+  .title-clip{clip-path:none !important;}
+  .skill-bar{transition:none !important;}
+}
+
+/* ── Touch devices: restore native cursor (custom cursor is mouse-only) ── */
+@media (hover:none),(pointer:coarse){
+  body,a,button,.hamburger,.btn-primary,.btn-ghost{cursor:auto !important;}
+  #cursor,#cursor-follower{display:none !important;}
+}
